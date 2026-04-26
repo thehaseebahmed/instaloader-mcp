@@ -1,0 +1,10 @@
+services:
+  instaloader-mcp:
+    build: .
+    image: instaloader-mcp:latest
+    container_name: instaloader-mcp
+    ports:
+      - "3001:3000"
+    environment:
+      - MCP_PORT=3000
+    restart: unless-stopped
